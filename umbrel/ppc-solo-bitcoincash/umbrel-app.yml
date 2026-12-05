@@ -1,0 +1,42 @@
+manifestVersion: 1
+id: ppc-solo-bitcoincash
+category: altcoin
+name: Bitcoin Cash Solo Pool
+version: "__VERSION__"
+tagline: Bitcoin Cash full node with your own solo mining pool
+description: >-
+  Bitcoin Cash Solo Pool runs a Bitcoin Cash full node (Bitcoin Cash Node, BCHN) and a Stratum V1 solo mining pool for SHA256d miners
+  (Bitaxe, NerdAxe, Antminer, Whatsminer, CGMiner and others) in a single app.
+
+
+  This is real solo mining: there is no pool fee and no shared payout. If one of your miners finds a valid block, the
+  block reward goes straight to the Bitcoin Cash address you enter in the dashboard. The app never asks for or stores private keys.
+
+
+  Miner connection:
+    - URL: `stratum+tcp://<your-device-ip>:9879`
+    - Username: `<your BCH address without the bitcoincash: prefix>.<worker name>` (in the dashboard, enter the address with the bitcoincash: prefix)
+    - Password: anything (e.g. `x`)
+
+
+  Notes:
+    - The node needs to download and verify the whole Bitcoin Cash blockchain first. This takes many hours up to days.
+    - The pool hands out work only after the node is synchronized and a payout address is set.
+    - Open the dashboard through the device IP address so the dashboard shows the right miner address.
+    - The dashboard has no password. Only use it inside your home network and never expose its port to the internet.
+    - Status: new software. Block finding was verified against a simulated node and a real BCHN regtest node; tests on mainnet, Docker and the Raspberry Pi have not been done yet and are documented in the repository. Check the release notes before you rely on it.
+developer: Bitcoin Cash Solo Pool contributors
+website: https://github.com/__GITHUB_OWNER__/bitcoincash-solo-pool
+repo: https://github.com/__GITHUB_OWNER__/bitcoincash-solo-pool
+support: https://github.com/__GITHUB_OWNER__/bitcoincash-solo-pool/issues
+submitter: Bitcoin Cash Solo Pool contributors
+submission: https://github.com/__GITHUB_OWNER__/bitcoincash-solo-pool
+dependencies: []
+port: 8783
+icon: https://raw.githubusercontent.com/__GITHUB_OWNER__/__STORE_REPO__/main/ppc-solo-bitcoincash/icon.svg
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  See the project changelog: https://github.com/__GITHUB_OWNER__/bitcoincash-solo-pool/blob/main/CHANGELOG.md
