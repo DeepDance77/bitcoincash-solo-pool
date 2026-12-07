@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.1.1
+- Neues Icon je Coin (Farbverlauf, eigene Farbe); Tab-Symbol des Dashboards ist jetzt dasselbe wie das Icon im App Store. Keine Funktionsänderung.
+
 ## 0.1.0
 Erste Version des Bitcoin Cash Solo Pools, abgeleitet vom eCash Solo Pool 0.1.8.
 - Node: **Bitcoin Cash Node (BCHN) 29.2.0** (offizielles Release-Binary, MIT; amd64 und arm64). Port P2P 8333, RPC 8332 (intern).
