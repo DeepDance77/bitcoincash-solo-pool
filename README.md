@@ -12,6 +12,8 @@ Eigene Bitcoin Cash Full Node mit Stratum-V1-Solo-Mining-Pool für Raspberry Pi 
 ## Status: in Entwicklung (0.1.0)
 Getestet gegen eine simulierte Node **und** gegen einen echten BCHN 29.2.0 im Regtest (drei vom Pool gefundene Blöcke wurden von der Node angenommen). **Nicht gelaufen:** Mainnet, Docker-Bau, Raspberry Pi, umbrelOS, 5tratumOS, echter Blockfund mit einem Miner. Die Mining-Funktion ist **nicht als produktionsreif freigegeben**. Offene Prüfungen: [`docs/LIVE-CHECKS.md`](docs/LIVE-CHECKS.md). Die Node ist das offizielle BCHN-Release-Binary; es nutzt kein jemalloc und sollte auf dem Raspberry Pi 5 laufen, ist dort aber ungetestet ([`docs/03-node.md`](docs/03-node.md)).
 
+**Mainnet (Meldung des Betreibers, 2026-12-20, nicht nachgeprüft):** Node synchronisiert, Miner angebunden, Pool bekommt Jobs und nimmt Shares an. Kein Blockfund, kein Dauertest; weiterhin nicht produktionsreif freigegeben. Einzelheiten: [`docs/LIVE-CHECKS.md`](docs/LIVE-CHECKS.md).
+
 Läuft neben den anderen Solo Pools (Peercoin, eCash, DigiByte) auf demselben Pi: eigene Ports (Dashboard 8783, Stratum 9879, P2P 8333).
 
 ## Systemvoraussetzungen
